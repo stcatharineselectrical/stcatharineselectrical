@@ -27,3 +27,6 @@ body{background:#fff}header{padding:18px max(5%,calc((100% - 1240px)/2))}.hero{m
   .paired-grid{grid-template-columns:1fr}
   .paired-item{padding:32px 5%}
 }
+
+/* Open FAQ accordion */
+.faq-section details{border-bottom:1px solid #d8d1c5;padding:16px 0}.faq-section summary{cursor:pointer;font-weight:700;color:#28313b;font-size:1.05rem}.faq-section summary:focus-visible{outline:2px solid #996422;outline-offset:4px}.faq-section details p{margin:12px 0 4px;max-width:none}
